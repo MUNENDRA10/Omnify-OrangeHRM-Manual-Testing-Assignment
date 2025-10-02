@@ -46,14 +46,14 @@ We used sample employee records stored in `testdata_employees.csv` format:
 
 | Test Case ID | Title              | Steps (detailed)                                                                 | Expected Result                                 | Status | Screenshot |
 |--------------|-------------------|----------------------------------------------------------------------------------|-------------------------------------------------|--------|------------|
-| LOGIN-01     | Valid login        | 1. Open login page. 2. Enter `Admin` / `admin123`. 3. Click **Login**. | User is redirected to Dashboard; Admin profile visible. | Pass | [View](./Screenshots/Login-Test-Cases/Login-01.png) |
-| LOGIN-02     | Invalid password   | 1. Enter `Admin` and invalid password. 2. Click **Login**. | Error message displayed: “Invalid credentials”. | Pass | [View](./Screenshots/Login-Test-Cases/Login-02.png) |
-| LOGIN-03     | Invalid username   | 1. Enter invalid username and valid password. 2. Click **Login**. | Error message displayed: “Invalid credentials”. | Pass | [View](./Screenshots/Login-Test-Cases/Login-03.png) |
-| LOGIN-04     | Empty fields       | 1. Leave username and/or password blank. 2. Click **Login**. | Required field error messages displayed. | Pass | [View](./Screenshots/Login-Test-Cases/Login-04.png) |
-| LOGIN-05     | SQL / special char input | 1. Enter `' OR '1'='1` in username field. 2. Click **Login**. | System does not allow login; error shown. | Pass | [View](./Screenshots/Login-Test-Cases/Login-05.png) |
+| LOGIN-01     | Valid login        | 1. Open login page. 2. Enter `Admin` / `admin123`. 3. Click **Login**. | User is redirected to Dashboard; Admin profile visible. | Pass | [View](./screenshots/Login-Test-Cases/Login-01.png) |
+| LOGIN-02     | Invalid password   | 1. Enter `Admin` and invalid password. 2. Click **Login**. | Error message displayed: “Invalid credentials”. | Pass | [View](./screenshots/Login-Test-Cases/Login-02.png) |
+| LOGIN-03     | Invalid username   | 1. Enter invalid username and valid password. 2. Click **Login**. | Error message displayed: “Invalid credentials”. | Pass | [View](./screenshots/Login-Test-Cases/Login-03.png) |
+| LOGIN-04     | Empty fields       | 1. Leave username and/or password blank. 2. Click **Login**. | Required field error messages displayed. | Pass | [View](./screenshots/Login-Test-Cases/Login-04.png) |
+| LOGIN-05     | SQL / special char input | 1. Enter `' OR '1'='1` in username field. 2. Click **Login**. | System does not allow login; error shown. | Pass | [View](./screenshots/Login-Test-Cases/Login-05.png) |
 | LOGIN-06     | Password masking   | 1. Type into password field. | Input characters masked (dots/bullets). | Pass | [View](./Screenshots/Login-Test-Cases/Login-06.png) |
-| LOGIN-07     | Session / logout behavior | 1. Login. 2. Logout. 3. Press browser Back button. | Protected pages not accessible; redirected to login. | Fail | [View](./Screenshots/Login-Test-Cases/Login-07.png) |
-| LOGIN-08     | Error clarity      | 1. Enter invalid credentials. 2. Observe error. | Error message should be clear, readable and accessible. | Fail | [View](./Screenshots/Login-Test-Cases/Login-08.png) |
+| LOGIN-07     | Session / logout behavior | 1. Login. 2. Logout. 3. Press browser Back button. | Protected pages not accessible; redirected to login. | Fail | [View](./screenshots/Login-Test-Cases/Login-07.png) |
+| LOGIN-08     | Error clarity      | 1. Enter invalid credentials. 2. Observe error. | Error message should be clear, readable and accessible. | Fail | [View](./screenshots/Login-Test-Cases/Login-08.png) |
 
 ---
 
@@ -61,12 +61,12 @@ We used sample employee records stored in `testdata_employees.csv` format:
 
 | Test Case ID | Title            | Steps (detailed)                                                                 | Expected Result                          | Status | Screenshot |
 |--------------|-----------------|----------------------------------------------------------------------------------|------------------------------------------|--------|------------|
-| PIM-01       | Add Employee     | Login → PIM → Employee List → Add → Fill form with CSV data → Save. | New employee created successfully. | Pass | [View](./Screenshots/PIM-Test-Cases/PAM-01.png) |
-| PIM-02       | Search Employee  | PIM → Employee List → Search by Name/ID. | Matching employee record displayed. | Pass | [View](./Screenshots/PIM-Test-Cases/PAM-02.png) |
-| PIM-03       | Edit Employee    | Search employee → Edit → Update Last Name → Save. | Updated details visible in Employee List. | Pass | [View](./Screenshots/PIM-Test-Cases/PAM-03.png) |
-| PIM-04       | Delete Employee  | Search employee → Delete → Confirm. | Employee removed from Employee List. | Pass | [View](./Screenshots/PIM-Test-Cases/PAM-04.png) |
-| PIM-05       | Pagination       | PIM → Employee List → Navigate Next/Prev. | Pagination works and updates rows. | Pass | [View](./Screenshots/PIM-Test-Cases/PAM-05.png) |
-| PIM-06       | Reset Search     | Enter criteria → Search → Click Reset. | Filters clear and full list displayed. | Pass | [View](./Screenshots/PIM-Test-Cases/PAM-06.png) |
+| PIM-01       | Add Employee     | Login → PIM → Employee List → Add → Fill form with CSV data → Save. | New employee created successfully. | Pass | [View](./screenshots/PIM-Test-Cases/PIM-01.png) |
+| PIM-02       | Search Employee  | PIM → Employee List → Search by Name/ID. | Matching employee record displayed. | Pass | [View](./screenshots/PIM-Test-Cases/PIM-02.png) |
+| PIM-03       | Edit Employee    | Search employee → Edit → Update Last Name → Save. | Updated details visible in Employee List. | Pass | [View](./screenshots/PIM-Test-Cases/PIM-03.png) |
+| PIM-04       | Delete Employee  | Search employee → Delete → Confirm. | Employee removed from Employee List. | Pass | [View](./screenshots/PIM-Test-Cases/PIM-04.png) |
+| PIM-05       | Pagination       | PIM → Employee List → Navigate Next/Prev. | Pagination works and updates rows. | Pass | [View](./screenshots/PIM-Test-Cases/PIM-05.png) |
+| PIM-06       | Reset Search     | Enter criteria → Search → Click Reset. | Filters clear and full list displayed. | Pass | [View](./screenshots/PIM-Test-Cases/PIM-06.png) |
 
 ---
 
@@ -76,9 +76,9 @@ We used sample employee records stored in `testdata_employees.csv` format:
 
 | Bug ID       | Module | Title / Description | Steps to Reproduce | Expected Result | Severity | Screenshot |
 |--------------|--------|---------------------|--------------------|-----------------|----------|------------|
-| BUG-LOGIN-01 | Login  | Ambiguous error message | 1. Enter valid username + invalid password. <br> 2. Click **Login**. | Error message should clearly state “Invalid username or password” without ambiguity. | Medium | [View](./Screenshots/Bug-Report/BUG-LOGIN-01.png) |
-| BUG-LOGIN-02 | Login  | Login button allows duplicate clicks | 1. Enter credentials. <br> 2. Double-click **Login** rapidly. | Login button should disable after first click to prevent duplicate submissions. | Medium | [View](./Screenshots/Bug-Report/BUG-LOGIN-01.png) |
-| BUG-LOGIN-03 | Login  | Username case sensitivity issue | 1. Enter Admin → Login successful. 2. Enter admin (all lowercase) → Login also successful. | System should enforce case sensitivity (if requirement is strict) OR document that it’s case-insensitive. | Low | [View](./Screenshots/Bug-Report/BUG-LOGIN-01.png) |
+| BUG-LOGIN-01 | Login  | Ambiguous error message | 1. Enter valid username + invalid password. <br> 2. Click **Login**. | Error message should clearly state “Invalid username or password” without ambiguity. | Medium | [View](./screenshots/Bug-Report/BUG-LOGIN-01.png) |
+| BUG-LOGIN-02 | Login  | Login button allows duplicate clicks | 1. Enter credentials. <br> 2. Double-click **Login** rapidly. | Login button should disable after first click to prevent duplicate submissions. | Medium | [View](./screenshots/Bug-Report/BUG-LOGIN-01.png) |
+| BUG-LOGIN-03 | Login  | Username case sensitivity issue | 1. Enter Admin → Login successful. 2. Enter admin (all lowercase) → Login also successful. | System should enforce case sensitivity (if requirement is strict) OR document that it’s case-insensitive. | Low | [View](./screenshots/Bug-Report/BUG-LOGIN-01.png) |
 
 
 
