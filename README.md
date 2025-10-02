@@ -111,4 +111,4 @@ We used sample employee records stored in `testdata_employees.csv` format:
 
 👨‍💻 **Author:** Munendra Pal  
 📅 **Submission Date:** 02-OCT-2025  
-🔗 **GitHub Repo Link:** [repo link](https://github.com/MUNENDRA10/Omnify-QA-Assignment-OrangeHRM-Manual-Testing.git)
+🔗 **GitHub Repo Link:** [repo link](https://github.com/MUNENDRA10/Omnify-OrangeHRM-Manual-Testing-Assignment)
